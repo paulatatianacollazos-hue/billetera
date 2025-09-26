@@ -1,0 +1,19 @@
+<div class="encabezado">
+  <div class="subencabezado">
+    <button (click)="inicio()">Inicio</button>
+    <button (click)="balans()">Balance</button>
+    <button (click)="paga()">Pagar</button>
+  </div>
+</div>
+<div class="container">
+  <h2>Realizar Pago</h2>
+
+  <label for="monto">Monto a pagar:</label>
+  <input type="number" id="monto" [(ngModel)]="montoPagar" min="0" />
+
+  <button (click)="pagar()">Pagar</button>
+
+  <div *ngIf="mensajeError" class="error">
+    {{ mensajeError }}
+  </div>
+</div>

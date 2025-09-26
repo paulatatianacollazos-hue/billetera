@@ -1,0 +1,63 @@
+.body{
+    height: 600px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.content{
+    min-height: 400px;
+    width: 400px;
+    background-color: pink;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+input{
+    font-size: 20px;
+    border-radius: 15px;
+    height: 30px;
+    width: 300px;
+}
+
+a{
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: palevioletred;
+    border-radius: 10px;
+    color: white;
+    font-size: 20px;
+}
+
+a:hover{
+    background-color: #ffffff;
+    color: black;
+}
+
+.content p{
+    margin-top: 70px;
+    color: white;
+    margin-bottom: 40px;
+    font-size: 40px;
+}
+
+.subcontent{
+    text-align: center;
+}
+
+button{
+    padding: 10px 30px;
+    background-color: #cccaca;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.mensaje p{
+    font-size: 30px;
+    margin-top: 0;
+    padding-top: 20px;
+}

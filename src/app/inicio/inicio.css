@@ -1,0 +1,24 @@
+.encabezado{
+    background-color: pink;
+    position: absolute;
+    width: 100%;
+    height: 100px;
+    top: 0;
+    
+    display: flex;
+    align-items: center;
+}
+
+.subencabezado{
+    height: auto;
+    width: auto;
+    margin-left: 20px;
+}
+
+.encabezado button{
+    border: none;
+    background-color: pink;
+    color: white;
+    font-size: 20px;
+
+}

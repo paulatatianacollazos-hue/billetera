@@ -1,0 +1,21 @@
+<div class="body">
+  <div class="content">
+    <div class="subcontent">
+        <p><b>Iniciar sesión</b></p>
+
+        <input
+            name="username" [(ngModel)]="username" placeholder="Usuario" required/><br><br>
+
+        <input
+            name="password" [(ngModel)]="password" type="password" placeholder="Contraseña" required/><br><br>
+
+        <button (click)="login()">Login</button>
+        <div class="mensaje">
+            <p *ngIf="show" style="color: white;">
+                {{ errorMessage }}
+            </p>
+        </div>
+    </div>
+
+  </div>
+</div>

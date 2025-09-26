@@ -1,0 +1,22 @@
+<div class="body">
+    <div class="encabezado">
+        <div class="subencabezado">
+            <button (click)="inicio()">Inicio</button>
+            <button (click)="balans()">Balance</button>
+            <button (click)="pagar()">pagar</button>
+        </div>
+    </div>
+
+  <div class="content">
+    <h1>Dashboard</h1>
+
+    <input type="text" placeholder="Gastos:" [(ngModel)]="gastos"><br><br>
+    <input type="text" placeholder="Ingresos:" [(ngModel)]="ingresos"><br><br><br>
+
+    <div class="boton"><button (click)="balance()">Calcular</button><br><br></div>
+
+    <div *ngIf="resultado !== null">
+      <strong>Resultado:</strong> {{ resultado }}
+    </div>
+  </div>
+</div>
